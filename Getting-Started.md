@@ -13,6 +13,6 @@ Assuming you have assembled your unit and are ready for software/code:
 * AlsaAudio
 
 ## Commands to download:
-``sudo pip3 install adafruit-circuitpython-sht31d``
-``sudo pip3 install yagmail``
-``sudo pip3 install pyalsaaudio``
+* ``sudo pip3 install adafruit-circuitpython-sht31d``
+* ``sudo pip3 install yagmail``
+* ``sudo pip3 install pyalsaaudio``
